@@ -1,0 +1,7 @@
+"trait","model","predictive_ability.mean","predictive_ability.sd","prediction_accuracy.mean","prediction_accuracy.sd"
+"anthracnose_score","GBLUP",0.475,0.015,0.584,0.012
+"grain_yield_t_ha","GBLUP",0.542,0.006,0.715,0.012
+"anthracnose_score","GBLUP + top marker",0.59,0.013,0.768,0.008
+"grain_yield_t_ha","GBLUP + top marker",0.519,0.011,0.691,0.01
+"anthracnose_score","RKHS",0.469,0.01,0.582,0.009
+"grain_yield_t_ha","RKHS",0.539,0.006,0.717,0.011

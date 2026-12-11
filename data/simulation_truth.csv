@@ -1,0 +1,3 @@
+trait,snp_id,chr,pos,variance_explained
+anthracnose_score,S3_26230738,3,26230738,0.2
+anthracnose_score,S8_44329625,8,44329625,0.1

@@ -1,0 +1,19 @@
+"trait","model","predicted_subpopulation","predictive_ability","prediction_accuracy"
+"grain_yield_t_ha","GBLUP","SubpopA",0.286,0.39
+"grain_yield_t_ha","RKHS","SubpopA",0.277,0.386
+"grain_yield_t_ha","GBLUP + top marker","SubpopA",0.261,0.393
+"anthracnose_score","GBLUP","SubpopA",0.367,0.397
+"anthracnose_score","RKHS","SubpopA",0.357,0.396
+"anthracnose_score","GBLUP + top marker","SubpopA",0.477,0.694
+"grain_yield_t_ha","GBLUP","SubpopB",0.346,0.447
+"grain_yield_t_ha","RKHS","SubpopB",0.342,0.44
+"grain_yield_t_ha","GBLUP + top marker","SubpopB",0.172,0.232
+"anthracnose_score","GBLUP","SubpopB",0.245,0.347
+"anthracnose_score","RKHS","SubpopB",0.234,0.335
+"anthracnose_score","GBLUP + top marker","SubpopB",0.478,0.662
+"grain_yield_t_ha","GBLUP","SubpopC",0.339,0.453
+"grain_yield_t_ha","RKHS","SubpopC",0.331,0.458
+"grain_yield_t_ha","GBLUP + top marker","SubpopC",0.252,0.41
+"anthracnose_score","GBLUP","SubpopC",0.332,0.396
+"anthracnose_score","RKHS","SubpopC",0.33,0.397
+"anthracnose_score","GBLUP + top marker","SubpopC",0.51,0.682
